@@ -25,14 +25,12 @@ const css = fs.readFileSync(path.resolve(__dirname, '../css/style.css'), 'utf8')
 // 1. LINK INTEGRITY VERIFICATION
 console.log('1. Testing URL & Project Link Integrity...');
 const expectedUrls = [
-  'https://ai-carrer-inteligence-4wrx3982x-faiz-khatri.vercel.app/',
+  'https://paypal-eight-lime.vercel.app',
+  'https://github.com/faizkhatri196/PayPal-',
+  'https://ai-carrer-inteligence.vercel.app',
   'https://github.com/faizkhatri196/AI-CARRER-INTELIGENCE.git',
-  'https://ai-copilot-interview-model.netlify.app/',
+  'https://interview-prep-roan-nine.vercel.app',
   'https://github.com/faizkhatri196/Ai-copilot-interview-model',
-  'https://ai-smart-city-managment-xi.vercel.app/location-intelligence',
-  'https://github.com/faizkhatri196/AI-SMART-CITY-MANAGMENT.git',
-  'https://house-price-prediction-1-mhsf.onrender.com',
-  'https://github.com/faizkhatri196/House_price-prediction-',
   'https://tourist-guide-gxyq.vercel.app/',
   'https://github.com/faizkhatri196/TOURIST-GUIDE.',
   'https://github.com/faizkhatri196',
@@ -49,7 +47,9 @@ expectedUrls.forEach(url => {
 // 2. PROJECT REPLACEMENT RULE VERIFICATION
 console.log('\n2. Testing Specific Project Addition/Removal Rules...');
 assert(!html.includes('Linkdin-Profile-JSON-fatch'), 'Removed LinkedIn Profile JSON Fetcher repo link as requested');
-assert(html.includes('AgentShield'), 'Added AgentShield — AI Payment Security project');
+assert(!html.includes('House_price-prediction-'), 'Removed AI House Price Prediction project as requested');
+assert(!html.includes('AI-SMART-CITY-MANAGMENT'), 'Removed AI Smart City Management project as requested');
+assert(html.includes('AgentShield'), 'Added AgentShield — Autonomous PayPal Payment Guardrails project');
 assert(html.includes('PayPal'), 'AgentShield explicitly mentions PayPal AI agent guardrails');
 
 // 3. SEMESTER / SPI / CGPA CLEANUP VERIFICATION

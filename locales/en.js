@@ -72,18 +72,14 @@ window.locale_en = {
     "filter_ai": "AI & Agents",
     "filter_fullstack": "Full Stack",
     "filter_web": "Web & Tools",
-    "p_agentshield_title": "AgentShield — AI Payment Security",
-    "p_agentshield_desc": "AI-powered payment security and guardrails architecture for PayPal AI agents, preventing prompt injections, unauthorized transactions, and adversarial policy bypasses.",
-    "p2_title": "AI Career Intelligence System",
-    "p2_desc": "Advanced career guidance platform using LLMs, RAG pipelines, and LangChain — delivering personalized professional insights and intelligent roadmap synthesis.",
-    "p3_title": "AI Copilot Interview Platform",
-    "p3_desc": "AI-powered interview assistant helping students master technical interviews with real-time feedback and structured evaluations.",
-    "p4_title": "AI Smart City Management",
-    "p4_desc": "Location intelligence platform for smart city infrastructure management and urban analytics.",
-    "p5_title": "AI House Price Prediction + 3D Platform",
-    "p5_desc": "AI price prediction with interactive 3D real estate visualization and market analytics.",
-    "p6_title": "Let's Travel World — Tourist Guide",
-    "p6_desc": "Worldwide travel guide with dynamic visual information and interactive regional maps."
+    "p_agentshield_title": "AgentShield — Autonomous PayPal Payment Guardrails",
+    "p_agentshield_desc": "Trust infrastructure and deterministic payment guardrails for PayPal AI agents — enforcing IntentGuard prompt-injection defense, pre-auth spending limits, and tamper-evident audit logs.",
+    "p2_title": "CareerLens AI — Talent Screening & Career Intelligence",
+    "p2_desc": "Enterprise AI/ML platform for 8-dimension candidate scoring, bulk multi-resume ingestion (250+ files via async queues), anonymized fair screening, and 30/60/90-day career roadmaps.",
+    "p3_title": "InterviewIQ — Real-Time AI Technical Interview Co-Pilot",
+    "p3_desc": "Real-time technical interview simulator featuring role-specific question synthesis, multi-round voice & code evaluation, and NLP answer scoring (~85% human-evaluator alignment).",
+    "p6_title": "TerraGuide — Interactive Global Travel & Destination Platform",
+    "p6_desc": "Full-stack destination intelligence platform delivering curated cultural guides, regional attraction discovery, interactive mapping, and responsive trip-planning workflows."
   },
   "skills": {
     "sec_num": "04",
@@ -104,11 +100,11 @@ window.locale_en = {
     "item1_year": "Jul 2026 — Aug 2026",
     "item1_company": "Sysslan IT Solutions",
     "item1_role": "Full Stack & AI Developer",
-    "item1_desc": "Architected and deployed production web applications and AI workflows using React.js, Node.js, and MongoDB Atlas. Owned staging-to-production deployment cycles and led technical workshops on LLM integrations.",
-    "item2_year": "2024 — Aug 2025",
+    "item1_desc": "Built and deployed full-stack web applications with React.js, Node.js, and database layers. Owned end-to-end production releases and organized company technical events.",
+    "item2_year": "May 2024 — Aug 2025",
     "item2_company": "Upwork / Freelance",
     "item2_role": "Freelance AI & Web Engineer",
-    "item2_desc": "Delivered 5+ client projects building automated Python AI workflows, RAG assistants, and interactive client dashboards with low latency."
+    "item2_desc": "Delivered 5+ client web & AI systems — cutting manual data-entry workload by ~40% via automated Python + React pipelines and reducing average page load times by 30%."
   },
   "edu": {
     "sec_num": "06",
@@ -122,12 +118,12 @@ window.locale_en = {
     "sec_num": "07",
     "sec_title": "Recognition",
     "heading": "HONORS & <em>MILESTONES</em>",
-    "a1_title": "AI & Open Source Hackathons",
-    "a1_desc": "Built and demonstrated advanced Agentic workflows and smart city intelligence prototypes under competitive constraints.",
+    "a1_title": "NPTEL Data Science & Deep Learning",
+    "a1_desc": "Completed NPTEL Python for Data Science with Distinction and Deep Learning (CNNs, RNNs, Transfer Learning), alongside hands-on Generative AI & LLM fine-tuning.",
     "a2_title": "Production Client Deliveries",
-    "a2_desc": "Successfully delivered 5+ production-grade AI & Full-Stack projects with high reliability, performance, and international client satisfaction.",
-    "a3_title": "Algorithmic Problem Solving",
-    "a3_desc": "Active competitive programmer on LeetCode mastering data structures, algorithms, graph traversals, and dynamic programming."
+    "a2_desc": "Delivered 5+ production-grade AI & Full-Stack systems for remote clients, automating ~40% of manual workflows and improving frontend load speeds by 30%.",
+    "a3_title": "300+ LeetCode Problems Solved",
+    "a3_desc": "Solved 300+ algorithmic challenges on LeetCode and 250+ quantitative reasoning problems, mastering data structures, graphs, and dynamic programming."
   },
   "contact": {
     "sec_num": "08",

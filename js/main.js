@@ -374,50 +374,6 @@
           ctx.strokeStyle = '#ccff00';
           ctx.lineWidth = 2;
           ctx.stroke();
-        } else if (type === 'smartcity') {
-          // Spatial Telemetry Radar Matrix
-          const cx = w / 2, cy = h / 2;
-          for (let rad = 30; rad <= 100; rad += 35) {
-            ctx.beginPath();
-            ctx.arc(cx, cy, rad, 0, Math.PI * 2);
-            ctx.strokeStyle = 'rgba(249, 250, 251, 0.12)';
-            ctx.stroke();
-          }
-          const bx = cx + Math.cos(frame * 0.02) * 65;
-          const by = cy + Math.sin(frame * 0.02) * 65;
-          ctx.beginPath();
-          ctx.arc(bx, by, 4.5, 0, Math.PI * 2);
-          ctx.fillStyle = '#ccff00';
-          ctx.shadowBlur = 10;
-          ctx.shadowColor = '#ccff00';
-          ctx.fill();
-          ctx.shadowBlur = 0;
-        } else if (type === 'house') {
-          // Isometric 3D Wireframe Cube
-          const cx = w / 2, cy = h / 2;
-          const s = 46;
-          const a = frame * 0.02;
-          const cosA = Math.cos(a) * s;
-          const sinA = Math.sin(a) * s;
-
-          ctx.strokeStyle = '#ccff00';
-          ctx.lineWidth = 1.4;
-
-          ctx.beginPath();
-          ctx.moveTo(cx - cosA, cy - 25);
-          ctx.lineTo(cx + sinA, cy - 50);
-          ctx.lineTo(cx + cosA, cy - 25);
-          ctx.lineTo(cx - sinA, cy);
-          ctx.closePath();
-          ctx.stroke();
-
-          ctx.beginPath();
-          ctx.moveTo(cx - cosA, cy + 30);
-          ctx.lineTo(cx + sinA, cy + 5);
-          ctx.lineTo(cx + cosA, cy + 30);
-          ctx.lineTo(cx - sinA, cy + 55);
-          ctx.closePath();
-          ctx.stroke();
         } else if (type === 'travel') {
           // Geo-Route Vector Beacons
           const cx = w / 2, cy = h / 2;
