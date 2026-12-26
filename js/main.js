@@ -11,8 +11,8 @@
   // 01 · CINEMATIC PRELOADER
   // ─────────────────────────────────────────────────────────────────
   const preloader = document.getElementById('preloader');
-  const preloaderCount = document.getElementById('preloader-count');
-  const preloaderBar = document.getElementById('preloader-progress-bar');
+  const preloaderCount = document.getElementById('preloaderCount') || document.getElementById('preloader-count');
+  const preloaderBar = document.getElementById('preloaderFill') || document.getElementById('preloader-progress-bar');
   const preloaderStatus = document.getElementById('preloader-status');
 
   let progress = 0;
@@ -20,15 +20,16 @@
   function runPreloader() {
     if (!preloader) {
       document.body.classList.add('site-loaded');
+      triggerHeroReveals();
       return;
     }
 
     const interval = setInterval(() => {
-      progress += Math.floor(Math.random() * 8) + 4;
+      progress += Math.floor(Math.random() * 14) + 10;
       if (progress > 100) progress = 100;
 
       if (preloaderCount) {
-        preloaderCount.textContent = (progress < 10 ? '00' : progress < 100 ? '0' : '') + progress + '%';
+        preloaderCount.textContent = (progress < 10 ? '0' : '') + progress + '%';
       }
       if (preloaderBar) {
         preloaderBar.style.width = progress + '%';
@@ -41,7 +42,7 @@
         }
 
         setTimeout(() => {
-          preloader.classList.add('preloader-exit');
+          preloader.classList.add('loaded', 'preloader-exit');
           document.body.classList.add('site-loaded');
           triggerHeroReveals();
 
@@ -49,16 +50,16 @@
             if (preloader.parentNode) {
               preloader.parentNode.removeChild(preloader);
             }
-          }, 850);
-        }, isReducedMotion ? 50 : 250);
+          }, 600);
+        }, isReducedMotion ? 30 : 160);
       }
-    }, isReducedMotion ? 10 : 35);
+    }, isReducedMotion ? 10 : 28);
   }
 
-  if (document.readyState === 'complete') {
-    runPreloader();
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', runPreloader);
   } else {
-    window.addEventListener('load', runPreloader);
+    runPreloader();
   }
 
   // ─────────────────────────────────────────────────────────────────
@@ -220,7 +221,7 @@
     heroReveals.forEach((el, i) => {
       setTimeout(() => {
         el.classList.add('in-view');
-      }, i * 90);
+      }, i * 45);
     });
   }
 
@@ -314,52 +315,49 @@
           ctx.stroke();
         }
 
-        // Project Simulation Typologies
+        // Project Simulation Typologies (Monochrome Editorial Gallery)
         if (type === 'agentshield') {
           const cx = w / 2, cy = h / 2;
-          const r = 85 + Math.sin(frame * 0.035) * 8;
+          const r = 68 + Math.sin(frame * 0.035) * 6;
 
           // Shield Barrier Ring
           ctx.beginPath();
           ctx.arc(cx, cy, r, 0, Math.PI * 2);
-          ctx.strokeStyle = 'rgba(204, 255, 0, 0.45)';
-          ctx.lineWidth = 1.8;
+          ctx.strokeStyle = 'rgba(244, 243, 239, 0.45)';
+          ctx.lineWidth = 1.5;
           ctx.stroke();
 
           // Intercept Radial Scan Beam
           ctx.beginPath();
           ctx.moveTo(cx, cy);
           ctx.arc(cx, cy, r, frame * 0.03, frame * 0.03 + 0.45);
-          ctx.fillStyle = 'rgba(204, 255, 0, 0.18)';
+          ctx.fillStyle = 'rgba(244, 243, 239, 0.16)';
           ctx.fill();
 
           // Core Neural Node
           ctx.beginPath();
-          ctx.arc(cx, cy, 9, 0, Math.PI * 2);
-          ctx.fillStyle = '#ccff00';
-          ctx.shadowBlur = 14;
-          ctx.shadowColor = '#ccff00';
+          ctx.arc(cx, cy, 7, 0, Math.PI * 2);
+          ctx.fillStyle = '#f4f3ef';
           ctx.fill();
-          ctx.shadowBlur = 0;
         } else if (type === 'career') {
           // Vector Semantic Graph
           const cx = w / 2, cy = h / 2;
           const count = 12;
           for (let i = 0; i < count; i++) {
             const angle = (i / count) * Math.PI * 2 + frame * 0.01;
-            const dist = 75 + Math.sin(frame * 0.02 + i) * 16;
+            const dist = 60 + Math.sin(frame * 0.02 + i) * 14;
             const nx = cx + Math.cos(angle) * dist;
             const ny = cy + Math.sin(angle) * dist;
 
             ctx.beginPath();
             ctx.moveTo(cx, cy);
             ctx.lineTo(nx, ny);
-            ctx.strokeStyle = 'rgba(204, 255, 0, 0.22)';
+            ctx.strokeStyle = 'rgba(244, 243, 239, 0.22)';
             ctx.stroke();
 
             ctx.beginPath();
-            ctx.arc(nx, ny, 3.5, 0, Math.PI * 2);
-            ctx.fillStyle = i % 2 === 0 ? '#ccff00' : '#f9fafb';
+            ctx.arc(nx, ny, 3.2, 0, Math.PI * 2);
+            ctx.fillStyle = i % 2 === 0 ? '#f4f3ef' : '#9ca3af';
             ctx.fill();
           }
         } else if (type === 'interview') {
@@ -368,27 +366,27 @@
           ctx.beginPath();
           ctx.moveTo(20, midY);
           for (let x = 20; x < w - 20; x += 8) {
-            const y = midY + Math.sin(x * 0.05 + frame * 0.08) * 24 * Math.cos(x * 0.02);
+            const y = midY + Math.sin(x * 0.05 + frame * 0.08) * 20 * Math.cos(x * 0.02);
             ctx.lineTo(x, y);
           }
-          ctx.strokeStyle = '#ccff00';
-          ctx.lineWidth = 2;
+          ctx.strokeStyle = '#f4f3ef';
+          ctx.lineWidth = 1.6;
           ctx.stroke();
         } else if (type === 'travel') {
           // Geo-Route Vector Beacons
           const cx = w / 2, cy = h / 2;
           ctx.beginPath();
-          ctx.ellipse(cx, cy, 95, 48, Math.PI / 6, 0, Math.PI * 2);
-          ctx.strokeStyle = 'rgba(204, 255, 0, 0.4)';
+          ctx.ellipse(cx, cy, 80, 40, Math.PI / 6, 0, Math.PI * 2);
+          ctx.strokeStyle = 'rgba(244, 243, 239, 0.35)';
           ctx.setLineDash([4, 4]);
           ctx.stroke();
           ctx.setLineDash([]);
 
-          const tx = cx + Math.cos(frame * 0.03) * 80;
-          const ty = cy + Math.sin(frame * 0.03) * 40;
+          const tx = cx + Math.cos(frame * 0.03) * 68;
+          const ty = cy + Math.sin(frame * 0.03) * 34;
           ctx.beginPath();
-          ctx.arc(tx, ty, 4.5, 0, Math.PI * 2);
-          ctx.fillStyle = '#ccff00';
+          ctx.arc(tx, ty, 4, 0, Math.PI * 2);
+          ctx.fillStyle = '#f4f3ef';
           ctx.fill();
         }
       }
@@ -583,6 +581,28 @@
           copyToast.classList.remove('show');
         }, 2800);
       }
+    });
+  }
+
+  // ─────────────────────────────────────────────────────────────────
+  // 13 · EDITORIAL PAPER / INK THEME TOGGLE
+  // ─────────────────────────────────────────────────────────────────
+  const themeToggleBtn = document.getElementById('themeToggleBtn');
+  const savedTheme = localStorage.getItem('pref-theme');
+  if (savedTheme === 'dark' || savedTheme === 'paper') {
+    document.documentElement.setAttribute('data-theme', savedTheme);
+    document.body.setAttribute('data-theme', savedTheme);
+    window.dispatchEvent(new CustomEvent('portfolio:themeChanged', { detail: { theme: savedTheme } }));
+  }
+
+  if (themeToggleBtn) {
+    themeToggleBtn.addEventListener('click', () => {
+      const current = document.documentElement.getAttribute('data-theme') || 'paper';
+      const next = current === 'paper' ? 'dark' : 'paper';
+      document.documentElement.setAttribute('data-theme', next);
+      document.body.setAttribute('data-theme', next);
+      localStorage.setItem('pref-theme', next);
+      window.dispatchEvent(new CustomEvent('portfolio:themeChanged', { detail: { theme: next } }));
     });
   }
 

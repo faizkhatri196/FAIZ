@@ -72,22 +72,23 @@
       const masterGroup = new THREE.Group();
       scene.add(masterGroup);
 
-      // Electric Acid Lime & Titanium Studio Palette
-      const limeColor = new THREE.Color(0xccff00);
-      const limeGlow = new THREE.Color(0xe0ff4f);
-      const darkFacet = new THREE.Color(0x07090e);
-      const wireColor = new THREE.Color(0x64748b);
+      // Swiss Ink & Paper Architectural Palette (adapts to Paper / Dark theme)
+      const isDarkTheme = () => document.documentElement.getAttribute('data-theme') === 'dark';
+      const limeColor = new THREE.Color(isDarkTheme() ? 0xccff00 : 0x0d0d0d);
+      const limeGlow = new THREE.Color(isDarkTheme() ? 0xe0ff4f : 0x111111);
+      const darkFacet = new THREE.Color(isDarkTheme() ? 0x07090e : 0xe8e6df);
+      const wireColor = new THREE.Color(isDarkTheme() ? 0x64748b : 0x3a3936);
 
       // 1. Central Quantum Geodesic Polyhedron (Icosahedron)
       const coreGeo = new THREE.IcosahedronGeometry(isMobile ? 1.5 : 1.85, 2);
 
-      // Dark Translucent Facets
+      // Translucent Facets
       const coreFacetMat = new THREE.MeshStandardMaterial({
         color: darkFacet,
-        roughness: 0.2,
-        metalness: 0.9,
+        roughness: 0.35,
+        metalness: 0.4,
         transparent: true,
-        opacity: 0.82,
+        opacity: isDarkTheme() ? 0.82 : 0.45,
         flatShading: true
       });
       const coreMesh = new THREE.Mesh(coreGeo, coreFacetMat);
@@ -98,7 +99,7 @@
         color: wireColor,
         wireframe: true,
         transparent: true,
-        opacity: 0.38
+        opacity: isDarkTheme() ? 0.38 : 0.52
       });
       const wireMesh = new THREE.Mesh(coreGeo, wireMat);
       masterGroup.add(wireMesh);
@@ -109,35 +110,46 @@
       pointGeo.setAttribute('position', posAttr);
       const pointMat = new THREE.PointsMaterial({
         color: limeGlow,
-        size: isMobile ? 0.08 : 0.12,
+        size: isMobile ? 0.08 : 0.11,
         transparent: true,
-        opacity: 0.95
+        opacity: 0.9
       });
       const vertexPoints = new THREE.Points(pointGeo, pointMat);
       masterGroup.add(vertexPoints);
 
       // 3. Gyroscopic Orbital Gimbal Rings
       // Ring A — Equator tilt
-      const ringAGeo = new THREE.TorusGeometry(isMobile ? 2.3 : 2.8, 0.018, 16, 120);
+      const ringAGeo = new THREE.TorusGeometry(isMobile ? 2.3 : 2.8, 0.015, 16, 120);
       const ringAMat = new THREE.MeshBasicMaterial({
         color: limeColor,
         transparent: true,
-        opacity: 0.6
+        opacity: 0.55
       });
       const ringA = new THREE.Mesh(ringAGeo, ringAMat);
       ringA.rotation.x = Math.PI / 3.2;
       masterGroup.add(ringA);
 
       // Ring B — Polar tilt
-      const ringBGeo = new THREE.TorusGeometry(isMobile ? 2.55 : 3.1, 0.014, 16, 120);
+      const ringBGeo = new THREE.TorusGeometry(isMobile ? 2.55 : 3.1, 0.012, 16, 120);
       const ringBMat = new THREE.MeshBasicMaterial({
-        color: new THREE.Color(0xf9fafb),
+        color: new THREE.Color(isDarkTheme() ? 0xf9fafb : 0x7a7872),
         transparent: true,
-        opacity: 0.35
+        opacity: 0.4
       });
       const ringB = new THREE.Mesh(ringBGeo, ringBMat);
       ringB.rotation.y = Math.PI / 3.6;
       masterGroup.add(ringB);
+
+      window.addEventListener('portfolio:themeChanged', () => {
+        const dark = isDarkTheme();
+        coreFacetMat.color.setHex(dark ? 0x07090e : 0xe8e6df);
+        coreFacetMat.opacity = dark ? 0.82 : 0.45;
+        wireMat.color.setHex(dark ? 0x64748b : 0x3a3936);
+        wireMat.opacity = dark ? 0.38 : 0.52;
+        pointMat.color.setHex(dark ? 0xe0ff4f : 0x111111);
+        ringAMat.color.setHex(dark ? 0xccff00 : 0x0d0d0d);
+        ringBMat.color.setHex(dark ? 0xf9fafb : 0x7a7872);
+      });
 
       // 4. Surrounding Neural Stardust Constellation
       const particleCount = isMobile ? 100 : 260;
