@@ -68,6 +68,15 @@ a {
 button {
   font-family: inherit;
   cursor: pointer;
+  touch-action: manipulation;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 3px;
 }
 
 img, canvas, svg {
@@ -366,7 +375,11 @@ body.cur-hover #ring {
 .top-bar-right {
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 10px;
+}
+
+.mobile-theme-btn {
+  display: none;
 }
 
 /* Language Switcher */
@@ -694,12 +707,27 @@ body.cur-hover #ring {
 
 .hero-monument-name {
   font-family: var(--font-sans);
-  font-size: clamp(2.3rem, 5.4vw, 5.2rem);
+  font-size: clamp(2.3rem, 5.2vw, 5rem);
   font-weight: 800;
-  letter-spacing: -0.05em;
-  line-height: 0.92;
+  letter-spacing: -0.025em;
+  line-height: 0.96;
   color: var(--ink);
   word-break: break-word;
+}
+
+.mobile-hero-tagline {
+  display: none;
+  font-family: var(--font-serif);
+  font-size: clamp(1.25rem, 4.2vw, 1.75rem);
+  font-weight: 500;
+  line-height: 1.3;
+  color: var(--ink-muted);
+  margin-top: 8px;
+}
+
+.mobile-hero-tagline em {
+  color: var(--ink);
+  font-style: italic;
 }
 
 .swiss-row2-left {
@@ -1880,6 +1908,9 @@ body.cur-hover #ring {
   .top-bar-center {
     display: none;
   }
+  .mobile-theme-btn {
+    display: inline-flex;
+  }
   .dock-burger {
     display: flex;
   }
@@ -1888,6 +1919,19 @@ body.cur-hover #ring {
   }
   .swiss-cell {
     border-right: none;
+  }
+  .mobile-hero-tagline {
+    display: block;
+  }
+  .swiss-row2-left,
+  .swiss-row2-right,
+  .swiss-row3-mid,
+  .swiss-row3-right .swiss-word-heavy {
+    display: none;
+  }
+  .swiss-centerpiece-cell,
+  .hero-3d-wrap {
+    min-height: 220px;
   }
   .swiss-split-header,
   .credentials-split,
@@ -1946,11 +1990,18 @@ body.cur-hover #ring {
     display: none;
   }
   .hero-monument-name {
-    font-size: 2.3rem;
+    font-size: 2.25rem;
   }
   .swiss-word-light,
   .swiss-word-heavy,
   .swiss-word-serif {
-    font-size: 2rem;
+    font-size: 1.85rem;
+  }
+  .lang-trigger,
+  .theme-toggle-btn,
+  .dock-burger,
+  .filter-btn,
+  .mobile-lang-btn {
+    min-height: 40px;
   }
 }

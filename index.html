@@ -32,12 +32,12 @@
   <div class="preloader" id="preloader" aria-hidden="true">
     <div class="preloader-grid">
       <div class="preloader-top">
-        <span class="mono-tag">EDITION // 2026</span>
+        <span class="mono-tag">PORTFOLIO // 2026</span>
         <span class="mono-tag">GUJARAT, INDIA</span>
       </div>
       <div class="preloader-center">
         <div class="preloader-name" data-i18n="preloader.title">FAIZ KHATRI</div>
-        <div class="preloader-sub" data-i18n="preloader.status">INITIALIZING CORE ENGINES...</div>
+        <div class="preloader-sub" id="preloader-status" data-i18n="preloader.status">SOFTWARE &amp; AI ENGINEERING</div>
       </div>
       <div class="preloader-bottom">
         <span class="preloader-counter" id="preloaderCount">00%</span>
@@ -53,16 +53,16 @@
     <a href="#hero" class="rail-monogram" aria-label="Faiz Khatri Home">FK</a>
 
     <nav class="rail-links" id="dockLinks" aria-label="Section Navigation">
-      <a href="#about" class="rail-link" data-i18n="nav.about">Manifesto</a>
-      <a href="#capabilities" class="rail-link" data-i18n="nav.capabilities">Disciplines</a>
+      <a href="#about" class="rail-link" data-i18n="nav.about">About</a>
+      <a href="#capabilities" class="rail-link" data-i18n="nav.capabilities">Capabilities</a>
       <a href="#work" class="rail-link" data-i18n="nav.work">Selected Work</a>
-      <a href="#expertise" class="rail-link" data-i18n="nav.expertise">Expertise</a>
-      <a href="#experience" class="rail-link" data-i18n="nav.experience">History</a>
+      <a href="#expertise" class="rail-link" data-i18n="nav.expertise">Skills</a>
+      <a href="#experience" class="rail-link" data-i18n="nav.experience">Experience</a>
       <a href="#contact" class="rail-link" data-i18n="nav.contact">Contact</a>
     </nav>
 
     <div class="rail-bottom">
-      <button class="theme-toggle-btn" id="themeToggleBtn" aria-label="Toggle Paper / Ink Theme" title="Toggle Paper / Ink Theme">◐</button>
+      <button class="theme-toggle-btn" id="themeToggleBtn" aria-label="Toggle Paper / Ink Theme" aria-pressed="false" title="Toggle Paper / Ink Theme">◐</button>
     </div>
   </aside>
 
@@ -72,17 +72,18 @@
   <header class="top-editorial-bar" id="navDock">
     <div class="top-bar-left">
       <a href="#hero" class="top-monogram">FK // 2026</a>
-      <span class="top-telemetry" id="navTelemetry">IST // LIVE</span>
+      <span class="top-telemetry" id="navTelemetry">GUJARAT, INDIA</span>
     </div>
 
     <div class="top-bar-center">
-      <a href="#about" class="top-inline-link" data-i18n="nav.about">Manifesto</a>
+      <a href="#about" class="top-inline-link" data-i18n="nav.about">About</a>
       <a href="#work" class="top-inline-link" data-i18n="nav.work">Selected Work</a>
-      <a href="#experience" class="top-inline-link" data-i18n="nav.experience">History</a>
+      <a href="#experience" class="top-inline-link" data-i18n="nav.experience">Experience</a>
       <a href="#contact" class="top-inline-link" data-i18n="nav.contact">Contact</a>
     </div>
 
     <div class="top-bar-right">
+      <button class="theme-toggle-btn mobile-theme-btn" id="mobileThemeToggleBtn" aria-label="Toggle Paper / Ink Theme" aria-pressed="false" title="Toggle Theme">◐</button>
       <!-- Language Switcher -->
       <div class="lang-selector">
         <button class="lang-trigger" id="langBtn" aria-haspopup="true" aria-expanded="false" aria-label="Select Language">
@@ -118,12 +119,12 @@
     </div>
 
     <nav class="drawer-nav" aria-label="Mobile Links">
-      <a href="#about" class="drawer-link" data-i18n="nav.about">Manifesto</a>
-      <a href="#capabilities" class="drawer-link" data-i18n="nav.capabilities">Disciplines</a>
+      <a href="#about" class="drawer-link" data-i18n="nav.about">About</a>
+      <a href="#capabilities" class="drawer-link" data-i18n="nav.capabilities">Capabilities</a>
       <a href="#work" class="drawer-link" data-i18n="nav.work">Selected Work</a>
-      <a href="#expertise" class="drawer-link" data-i18n="nav.expertise">Expertise</a>
-      <a href="#experience" class="drawer-link" data-i18n="nav.experience">History</a>
-      <a href="#education" class="drawer-link" data-i18n="nav.education">Academy</a>
+      <a href="#expertise" class="drawer-link" data-i18n="nav.expertise">Skills</a>
+      <a href="#experience" class="drawer-link" data-i18n="nav.experience">Experience</a>
+      <a href="#education" class="drawer-link" data-i18n="nav.education">Education</a>
       <a href="#contact" class="drawer-link" data-i18n="nav.contact">Contact</a>
     </nav>
 
@@ -153,14 +154,15 @@
       <div class="swiss-hero-grid">
         <!-- Row 1 -->
         <div class="swiss-cell swiss-note-cell reveal rd1">
-          <span class="mono-tag" data-i18n="hero.eyebrow">SOFTWARE ENGINEER // AI SYSTEMS ARCHITECT // GUJARAT, INDIA</span>
+          <span class="mono-tag" data-i18n="hero.eyebrow">SOFTWARE ENGINEER · AI ENGINEER · GUJARAT, INDIA</span>
         </div>
         <div class="swiss-cell swiss-display-cell reveal rd1">
           <span class="swiss-word-light">I'm</span>
           <h1 class="hero-monument-name">Faiz Khatri</h1>
+          <p class="mobile-hero-tagline" data-i18n="hero.mobile_tagline">I engineer <em>intelligent</em> software systems.</p>
         </div>
         <div class="swiss-cell swiss-note-cell reveal rd1">
-          <span class="mono-tag" data-i18n="hero.status_badge">AVAILABLE FOR GLOBAL IMPACT</span>
+          <span class="mono-tag" data-i18n="hero.status_badge">OPEN TO SOFTWARE &amp; AI ROLES</span>
         </div>
 
         <!-- Row 2 -->
@@ -171,10 +173,6 @@
         <div class="swiss-cell swiss-centerpiece-cell reveal rd2">
           <div class="hero-3d-wrap">
             <div id="hero-3d-canvas-wrap" style="width:100%;height:100%;"></div>
-            <div class="hero-hud-caption">
-              <span>N°00 // NEURAL LATTICE</span>
-              <span>60FPS WEBGL</span>
-            </div>
           </div>
         </div>
         <div class="swiss-cell swiss-display-cell swiss-row2-right reveal rd2">
@@ -184,11 +182,11 @@
         <!-- Row 3 -->
         <div class="swiss-cell swiss-statement-cell reveal rd3">
           <div class="hero-typewriter-row">
-            <span class="hero-tw-pre" data-i18n="hero.tw_pre">Synthesizing →</span>
+            <span class="hero-tw-pre" data-i18n="hero.tw_pre">Focus →</span>
             <span id="typed" class="hero-tw-word"></span><span class="hero-tw-cursor">|</span>
           </div>
           <p class="hero-statement" data-i18n="hero.statement">
-            Architecting production-ready <strong>Agentic AI workflows</strong>, <strong>Advanced RAG systems</strong>, and high-performance digital products with <strong>AWS Bedrock, Python & Modern Web Stacks</strong>. Based in Gujarat, India.
+            Architecting production-ready <strong>Agentic AI workflows</strong>, <strong>Advanced RAG systems</strong>, and high-performance digital products with <strong>AWS Bedrock, Python &amp; Modern Web Stacks</strong>. Based in Gujarat, India.
           </p>
         </div>
         <div class="swiss-cell swiss-display-cell swiss-row3-mid reveal rd3">
@@ -197,9 +195,9 @@
         <div class="swiss-cell swiss-display-cell swiss-row3-right reveal rd3">
           <span class="swiss-word-heavy">systems</span>
           <div class="hero-swiss-actions">
-            <a href="#work" class="swiss-paren-link magnetic" data-i18n="hero.btn_work">Explore Works ↓</a>
+            <a href="#work" class="swiss-paren-link magnetic" data-i18n="hero.btn_work">View Work ↓</a>
             <a href="resume.pdf" target="_blank" rel="noopener" class="swiss-paren-link magnetic" data-i18n="hero.btn_resume">Resume ↗</a>
-            <a href="#contact" class="swiss-paren-link magnetic" data-i18n="hero.btn_contact">Initiate Contact →</a>
+            <a href="#contact" class="swiss-paren-link magnetic" data-i18n="hero.btn_contact">Get in Touch →</a>
           </div>
         </div>
       </div>
@@ -213,10 +211,10 @@
     <!-- ═══════════════════════════════════════
          02 · ABOUT & ARCHITECTURAL DISCIPLINES
     ═══════════════════════════════════════ -->
-    <section id="about" class="section-swiss" aria-label="Engineering Manifesto">
+    <section id="about" class="section-swiss" aria-label="About">
       <div class="swiss-split-header">
         <div class="swiss-split-left reveal rd1">
-          <span class="mono-tag">N°01 // MANIFESTO</span>
+          <span class="mono-tag">01 // ABOUT</span>
           <h2 class="about-headline" data-i18n="about.headline">
             Engineering software where <em>machine intelligence</em> meets <em>production precision.</em>
           </h2>
@@ -243,7 +241,7 @@
             </div>
           </div>
           <div class="about-actions">
-            <a href="#contact" class="btn-primary magnetic" data-i18n="about.btn_talk">Initiate Conversation →</a>
+            <a href="#contact" class="btn-primary magnetic" data-i18n="about.btn_talk">Get in Touch →</a>
             <a href="https://github.com/faizkhatri196" target="_blank" rel="noopener" class="btn-ghost magnetic">GitHub Profile ↗</a>
           </div>
         </div>
@@ -288,9 +286,9 @@
     <section id="work" class="section-swiss work-swiss-section" aria-label="Selected Engineering Work">
       <div class="work-swiss-topbar">
         <div class="work-topbar-left reveal rd1">
-          <span class="mono-tag">N°02 // VERIFIED PRODUCTION SYSTEMS</span>
-          <h2 class="sec-title-outline" data-i18n="projects.heading">FEATURED <em>SHOWCASE</em></h2>
-          <p class="sec-subtitle" data-i18n="projects.subheading">A curated portfolio of verified software products, autonomous AI systems, and interactive architectures.</p>
+          <span class="mono-tag">02 // SELECTED WORK</span>
+          <h2 class="sec-title-outline" data-i18n="projects.heading">SELECTED <em>WORK</em></h2>
+          <p class="sec-subtitle" data-i18n="projects.subheading">Production software products, AI systems, and full-stack web applications.</p>
         </div>
 
         <div class="work-filter-bar reveal rd2" role="toolbar" aria-label="Project filter controls">
@@ -346,8 +344,8 @@
           <div class="project-visual-stage">
             <canvas class="project-canvas-simulation" data-sim="career"></canvas>
             <div class="project-stage-hud">
-              <span class="stage-badge-spec">FASTAPI // ADVANCED RAG</span>
-              <span class="stage-sub-telemetry">8-DIMENSION TALENT ENGINE</span>
+              <span class="stage-badge-spec">CAREERLENS // ML &amp; NLP PIPELINE</span>
+              <span class="stage-sub-telemetry">8-DIMENSION SCORING</span>
             </div>
           </div>
 
@@ -403,8 +401,8 @@
           <div class="project-visual-stage">
             <canvas class="project-canvas-simulation" data-sim="travel"></canvas>
             <div class="project-stage-hud">
-              <span class="stage-badge-spec">TRAVEL INTELLIGENCE</span>
-              <span class="stage-sub-telemetry">GLOBAL COORDINATE RADAR</span>
+              <span class="stage-badge-spec">TERRAGUIDE // TRAVEL PLATFORM</span>
+              <span class="stage-sub-telemetry">DESTINATION DISCOVERY</span>
             </div>
           </div>
 
@@ -661,8 +659,8 @@
     ═══════════════════════════════════════ -->
     <section id="experience" class="section-swiss" aria-label="Professional Experience">
       <div class="track-header-row reveal rd1">
-        <span class="mono-tag">N°03 // VERIFIED EMPLOYMENT</span>
-        <h2 class="sec-title-serif" data-i18n="exp.heading">PROFESSIONAL <em>HISTORY</em></h2>
+        <span class="mono-tag">03 // EXPERIENCE</span>
+        <h2 class="sec-title-serif" data-i18n="exp.heading">PROFESSIONAL <em>EXPERIENCE</em></h2>
       </div>
 
       <div class="track-table-wrap reveal rd2">
@@ -701,11 +699,11 @@
     <!-- ═══════════════════════════════════════
          05 · TECHNICAL EXPERTISE MATRIX
     ═══════════════════════════════════════ -->
-    <section id="expertise" class="section-swiss" aria-label="Technical Expertise">
+    <section id="expertise" class="section-swiss" aria-label="Technical Skills">
       <div class="track-header-row reveal rd1">
-        <span class="mono-tag">N°04 // ARCHITECTURAL TOOLCHAIN</span>
-        <h2 class="sec-title-serif" data-i18n="skills.heading">TECHNICAL <em>EXPERTISE</em></h2>
-        <p class="sec-subtitle" data-i18n="skills.subheading">Comprehensive technical stack spanning generative intelligence, systems engineering, and modern frontend craft.</p>
+        <span class="mono-tag">04 // TECHNICAL SKILLS</span>
+        <h2 class="sec-title-serif" data-i18n="skills.heading">TECHNICAL <em>SKILLS</em></h2>
+        <p class="sec-subtitle" data-i18n="skills.subheading">Core languages, AI frameworks, and full-stack engineering tools used in production.</p>
       </div>
 
       <div class="skills-swiss-grid">
@@ -804,11 +802,11 @@
     <!-- ═══════════════════════════════════════
          06 · EDUCATION (ACADEMIC FOUNDATION)
     ═══════════════════════════════════════ -->
-    <section id="education" class="section-swiss" aria-label="Academic Foundation">
+    <section id="education" class="section-swiss" aria-label="Education">
       <div class="swiss-split-header" style="border-bottom:none;padding-bottom:0;">
         <div class="reveal rd1">
-          <span class="mono-tag">N°05 // ACADEMIC FOUNDATION</span>
-          <h2 class="sec-title-serif" style="margin-top:14px;" data-i18n="edu.heading">ACADEMIC <em>FOUNDATION</em></h2>
+          <span class="mono-tag">05 // EDUCATION</span>
+          <h2 class="sec-title-serif" style="margin-top:14px;" data-i18n="edu.heading">ACADEMIC <em>EDUCATION</em></h2>
         </div>
         <div class="edu-block reveal rd2" style="margin-top:0;padding-top:0;border-top:none;">
           <h3 class="edu-institution" data-i18n="edu.title">Gujarat Technological University</h3>
@@ -821,12 +819,12 @@
     <!-- ═══════════════════════════════════════
          07 · CONTACT CONSOLE
     ═══════════════════════════════════════ -->
-    <section id="contact" class="section-swiss" aria-label="Contact Console">
+    <section id="contact" class="section-swiss" aria-label="Contact">
       <div class="contact-console-grid">
         <div class="contact-left reveal rd1">
-          <span class="mono-tag">N°06 // TRANSMISSION CONSOLE</span>
+          <span class="mono-tag">06 // CONTACT</span>
           <h2 class="contact-hero-heading" data-i18n="contact.heading">
-            LET'S BUILD SOMETHING <em>EXTRAORDINARY.</em>
+            GET IN <em>TOUCH.</em>
           </h2>
           <p class="contact-narrative" data-i18n="contact.body">
             Interested in building cutting-edge AI systems, agentic workflows, or scalable web platforms? Feel free to reach out directly.
@@ -870,7 +868,7 @@
                 <textarea id="cf-msg" class="field-textarea" placeholder="Hello Faiz, I would like to discuss an opportunity or architecture..." required></textarea>
               </div>
               <button type="submit" class="btn-primary magnetic" id="sendBtn" data-i18n="contact.btn_send" style="width:100%;text-align:center;">
-                Dispatch Transmission →
+                Send Message →
               </button>
             </form>
           </div>

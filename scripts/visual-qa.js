@@ -224,6 +224,48 @@ async function runVisualQA() {
         await page.waitForTimeout(400);
         const enNav = await page.locator('#dockLinks a').first().innerText();
         console.log(`  ✓ PASS: Switch back to English verified (first dock link: "${enNav}")`);
+
+        // Test CareerLens AI Pipeline Stage Inspector & capture case study screenshot
+        const caseStudyEl = page.locator('#careerlens-case-study');
+        await caseStudyEl.scrollIntoViewIfNeeded();
+        await page.waitForTimeout(350);
+        await page.click('.cs-pipeline-node[data-stage="features"]', { force: true });
+        await page.waitForTimeout(250);
+        const stageModText = await page.locator('#csStageModule').innerText();
+        if (!stageModText.toLowerCase().includes('feature_engineering.py')) {
+          errors.push(`CareerLens stage inspector did not update module text: "${stageModText}"`);
+        } else {
+          console.log(`  ✓ PASS: CareerLens pipeline stage inspector verified ("${stageModText}")`);
+        }
+        await page.screenshot({ path: path.join(SCREENSHOT_DIR, 'case-study-1280px.png'), fullPage: false });
+
+        // Test Theme Toggle (Paper -> Dark -> Paper)
+        await page.click('#themeToggleBtn', { force: true });
+        await page.waitForTimeout(200);
+        const darkTheme = await page.evaluate(() => document.documentElement.getAttribute('data-theme'));
+        if (darkTheme !== 'dark') {
+          errors.push(`Desktop theme toggle failed to switch to dark (got "${darkTheme}")`);
+        } else {
+          console.log('  ✓ PASS: Desktop theme toggle Paper -> Dark verified');
+        }
+        await page.click('#themeToggleBtn', { force: true });
+      }
+
+      if (vp.width === 375) {
+        const mobileThemeBtn = page.locator('#mobileThemeToggleBtn');
+        if (!(await mobileThemeBtn.isVisible())) {
+          errors.push('Mobile theme toggle button is not visible at 375px');
+        } else {
+          await mobileThemeBtn.click();
+          await page.waitForTimeout(200);
+          const mobileTheme = await page.evaluate(() => document.documentElement.getAttribute('data-theme'));
+          if (mobileTheme !== 'dark') {
+            errors.push(`Mobile theme toggle failed at 375px (got "${mobileTheme}")`);
+          } else {
+            console.log('  ✓ PASS: Mobile theme toggle verified at 375px');
+          }
+          await mobileThemeBtn.click();
+        }
       }
 
       await context.close();

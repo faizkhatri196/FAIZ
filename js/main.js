@@ -532,11 +532,11 @@
       e.preventDefault();
       const originalText = sendBtn.innerHTML;
 
-      sendBtn.innerHTML = '<span>Transmitting...</span>';
+      sendBtn.innerHTML = '<span>Sending...</span>';
       sendBtn.disabled = true;
 
       setTimeout(() => {
-        sendBtn.innerHTML = '<span>Transmission Dispatched ✓</span>';
+        sendBtn.innerHTML = '<span>Message Sent ✓</span>';
         sendBtn.style.backgroundColor = '#22c55e';
         sendBtn.style.borderColor = '#22c55e';
         sendBtn.style.color = '#fff';
@@ -588,23 +588,35 @@
   // 13 · EDITORIAL PAPER / INK THEME TOGGLE
   // ─────────────────────────────────────────────────────────────────
   const themeToggleBtn = document.getElementById('themeToggleBtn');
+  const mobileThemeToggleBtn = document.getElementById('mobileThemeToggleBtn');
+  const themeButtons = [themeToggleBtn, mobileThemeToggleBtn].filter(Boolean);
+
+  function syncThemeButtons(theme) {
+    const isDark = theme === 'dark';
+    themeButtons.forEach((btn) => {
+      btn.setAttribute('aria-pressed', isDark ? 'true' : 'false');
+    });
+  }
+
   const savedTheme = localStorage.getItem('pref-theme');
   if (savedTheme === 'dark' || savedTheme === 'paper') {
     document.documentElement.setAttribute('data-theme', savedTheme);
     document.body.setAttribute('data-theme', savedTheme);
+    syncThemeButtons(savedTheme);
     window.dispatchEvent(new CustomEvent('portfolio:themeChanged', { detail: { theme: savedTheme } }));
   }
 
-  if (themeToggleBtn) {
-    themeToggleBtn.addEventListener('click', () => {
+  themeButtons.forEach((btn) => {
+    btn.addEventListener('click', () => {
       const current = document.documentElement.getAttribute('data-theme') || 'paper';
       const next = current === 'paper' ? 'dark' : 'paper';
       document.documentElement.setAttribute('data-theme', next);
       document.body.setAttribute('data-theme', next);
       localStorage.setItem('pref-theme', next);
+      syncThemeButtons(next);
       window.dispatchEvent(new CustomEvent('portfolio:themeChanged', { detail: { theme: next } }));
     });
-  }
+  });
 
   // ─────────────────────────────────────────────────────────────────
   // 14 · CAREERLENS AI PIPELINE STAGE INSPECTOR

@@ -1,24 +1,25 @@
 window.locale_ja = {
   "nav": {
-    "about": "マニフェスト",
-    "capabilities": "領域",
+    "about": "概要",
+    "capabilities": "専門領域",
     "work": "実績",
-    "expertise": "専門分野",
+    "expertise": "スキル",
     "experience": "職歴",
-    "education": "学術",
+    "education": "学歴",
     "contact": "連絡先",
     "resume": "履歴書",
     "github": "GitHub"
   },
   "preloader": {
     "title": "FAIZ KHATRI",
-    "status": "コアエンジンの初期化中...",
-    "ready": "システムオンライン"
+    "status": "SOFTWARE & AI ENGINEERING",
+    "ready": "READY"
   },
   "hero": {
-    "eyebrow": "SOFTWARE ENGINEER // AI SYSTEMS ARCHITECT // GUJARAT, INDIA",
+    "eyebrow": "ソフトウェアエンジニア · AIエンジニア · インド・グジャラート州",
     "role": "SOFTWARE ENGINEER | AI ENGINEER | FULL STACK DEVELOPER",
-    "tw_pre": "開発領域 →",
+    "mobile_tagline": "<em>知的</em>ソフトウェアシステムを設計・実装しています。",
+    "tw_pre": "専門領域 →",
     "typewriter": [
       "エージェンティック AI ワークフロー",
       "Advanced RAG アーキテクチャ",
@@ -27,7 +28,7 @@ window.locale_ja = {
       "スケーラブルなフルスタック製品"
     ],
     "statement": "<strong>AWS Bedrock、Python、最新Web技術</strong>を駆使し、本番環境仕様の<strong>エージェンティックAI</strong>や<strong>Advanced RAGシステム</strong>、堅牢な知的ソフトウェアを設計・構築。インド・グジャラート州在住。",
-    "status_badge": "高難度案件・チーム参画受付中",
+    "status_badge": "ソフトウェア・AIエンジニア職を募集中",
     "btn_work": "実績を見る ↓",
     "btn_resume": "履歴書 ↗",
     "btn_contact": "お問い合わせ →",
@@ -39,7 +40,7 @@ window.locale_ja = {
     "headline": "機械知能と本番環境の精密エンジニアリングが交差するソフトウェアを設計・実装します。",
     "body1": "インド・グジャラート州を拠点とする<strong>ソフトウェアエンジニア、AIエンジニア、フルスタックデベロッパー</strong>の Faiz Khatri です。自律型エージェントワークフロー、本番環境仕様の Advanced RAG アーキテクチャ、そして <strong>AWS Bedrock</strong>、<strong>Python</strong>、<strong>LangGraph</strong>、<strong>React</strong> をベースにした拡張性の高い Web システムの開発を専門としています。",
     "body2": "表面的なラッパーではなく、検証可能なエージェント推論、低遅延セマンティック検索、美しいアーキテクチャ境界、そして実社会での実用的価値を最重視しています。",
-    "btn_talk": "対話を開始する →",
+    "btn_talk": "お問い合わせ →",
     "info_edu_k": "学歴",
     "info_edu_v1": "情報技術学士 (B.E. in IT)",
     "info_edu_v2": "グジャラート工科大学 (GEC Modasa)",

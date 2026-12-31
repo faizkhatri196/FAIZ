@@ -1,24 +1,25 @@
 window.locale_en = {
   "nav": {
-    "about": "Manifesto",
-    "capabilities": "Disciplines",
+    "about": "About",
+    "capabilities": "Capabilities",
     "work": "Selected Work",
-    "expertise": "Expertise",
-    "experience": "History",
-    "education": "Academy",
+    "expertise": "Skills",
+    "experience": "Experience",
+    "education": "Education",
     "contact": "Contact",
     "resume": "Resume",
     "github": "GitHub"
   },
   "preloader": {
     "title": "FAIZ KHATRI",
-    "status": "INITIALIZING CORE ENGINES...",
-    "ready": "SYSTEM ONLINE"
+    "status": "SOFTWARE & AI ENGINEERING",
+    "ready": "READY"
   },
   "hero": {
-    "eyebrow": "SOFTWARE ENGINEER // AI SYSTEMS ARCHITECT // GUJARAT, INDIA",
+    "eyebrow": "SOFTWARE ENGINEER · AI ENGINEER · GUJARAT, INDIA",
     "role": "SOFTWARE ENGINEER | AI ENGINEER | FULL STACK DEVELOPER",
-    "tw_pre": "Synthesizing →",
+    "mobile_tagline": "I engineer <em>intelligent</em> software systems.",
+    "tw_pre": "Focus →",
     "typewriter": [
       "Agentic AI Workflows",
       "Advanced RAG Architectures",
@@ -26,11 +27,11 @@ window.locale_en = {
       "AWS Bedrock Orchestration",
       "Scalable Full-Stack Systems"
     ],
-    "statement": "Architecting production-ready <strong>Agentic AI workflows</strong>, <strong>Advanced RAG systems</strong>, and high-performance digital products with <strong>AWS Bedrock, Python & Modern Web Stacks</strong>. Based in Gujarat, India.",
-    "status_badge": "AVAILABLE FOR GLOBAL IMPACT",
-    "btn_work": "Explore Works ↓",
+    "statement": "Architecting production-ready <strong>Agentic AI workflows</strong>, <strong>Advanced RAG systems</strong>, and high-performance digital products with <strong>AWS Bedrock, Python &amp; Modern Web Stacks</strong>. Based in Gujarat, India.",
+    "status_badge": "OPEN TO SOFTWARE & AI ROLES",
+    "btn_work": "View Work ↓",
     "btn_resume": "Resume ↗",
-    "btn_contact": "Initiate Contact →",
+    "btn_contact": "Get in Touch →",
     "scroll": "DISCOVER"
   },
   "about": {
@@ -39,7 +40,7 @@ window.locale_en = {
     "headline": "Engineering software where <em>machine intelligence</em> meets <em>production precision.</em>",
     "body1": "I am Faiz Khatri, a <strong>Software Engineer, AI Engineer & Full Stack Developer</strong> based in Gujarat, India. I specialize in designing autonomous agentic workflows, production-ready Advanced RAG architectures, and scalable intelligent web systems powered by <strong>AWS Bedrock</strong>, <strong>Python</strong>, <strong>LangGraph</strong>, and <strong>React</strong>.",
     "body2": "My engineering philosophy prioritizes verifiable agent reasoning, low-latency semantic retrieval, clean architectural boundaries, and practical real-world utility over superficial wrappers.",
-    "btn_talk": "Initiate Conversation →",
+    "btn_talk": "Get in Touch →",
     "info_edu_k": "Education",
     "info_edu_v1": "B.E. in Information Technology",
     "info_edu_v2": "Gujarat Technological University (GEC Modasa)",
@@ -66,8 +67,8 @@ window.locale_en = {
   "projects": {
     "sec_num": "03",
     "sec_title": "Selected Work",
-    "heading": "FEATURED <em>SHOWCASE</em>",
-    "subheading": "A curated portfolio of verified software products, autonomous AI systems, and interactive architectures.",
+    "heading": "SELECTED <em>WORK</em>",
+    "subheading": "Production software products, AI systems, and full-stack web applications.",
     "filter_all": "All Works",
     "filter_ai": "AI & Agents",
     "filter_fullstack": "Full Stack",
@@ -85,8 +86,8 @@ window.locale_en = {
   "skills": {
     "sec_num": "04",
     "sec_title": "Technical Architecture",
-    "heading": "TECHNICAL <em>EXPERTISE</em>",
-    "subheading": "Comprehensive technical stack spanning generative intelligence, systems engineering, and modern frontend craft.",
+    "heading": "TECHNICAL <em>SKILLS</em>",
+    "subheading": "Core languages, AI frameworks, and full-stack engineering tools used in production.",
     "g1_title": "AI & Agentic Systems",
     "g2_title": "RAG & LLM Engineering",
     "g3_title": "Frontend Engineering",
@@ -97,7 +98,7 @@ window.locale_en = {
   "exp": {
     "sec_num": "05",
     "sec_title": "Work History",
-    "heading": "PROFESSIONAL <em>HISTORY</em>",
+    "heading": "PROFESSIONAL <em>EXPERIENCE</em>",
     "item1_year": "Jul 2026 — Aug 2026",
     "item1_company": "Sysslan IT Solutions",
     "item1_role": "Full Stack & AI Developer",
@@ -110,7 +111,7 @@ window.locale_en = {
   "edu": {
     "sec_num": "06",
     "sec_title": "Academic Foundation",
-    "heading": "ACADEMIC <em>FOUNDATION</em>",
+    "heading": "ACADEMIC <em>EDUCATION</em>",
     "title": "Gujarat Technological University",
     "degree": "B.E. Information Technology",
     "meta": "GEC Modasa · Gujarat, India"
@@ -129,12 +130,12 @@ window.locale_en = {
   "contact": {
     "sec_num": "08",
     "sec_title": "Get In Touch",
-    "heading": "LET'S BUILD SOMETHING <em>EXTRAORDINARY.</em>",
+    "heading": "GET IN <em>TOUCH.</em>",
     "body": "Interested in building cutting-edge AI systems, agentic workflows, or scalable web platforms? Feel free to reach out directly.",
     "form_name": "Your Name",
     "form_email": "Your Email",
     "form_msg": "Project or Inquiry Details",
-    "btn_send": "Dispatch Transmission →",
+    "btn_send": "Send Message →",
     "copied": "Copied to Clipboard!"
   },
   "case_study": {

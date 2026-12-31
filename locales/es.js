@@ -1,24 +1,25 @@
 window.locale_es = {
   "nav": {
-    "about": "Manifiesto",
-    "capabilities": "Disciplinas",
+    "about": "Acerca",
+    "capabilities": "Capacidades",
     "work": "Proyectos",
-    "expertise": "Especialización",
-    "experience": "Historial",
-    "education": "Academia",
+    "expertise": "Habilidades",
+    "experience": "Experiencia",
+    "education": "Educación",
     "contact": "Contacto",
     "resume": "Currículum",
     "github": "GitHub"
   },
   "preloader": {
     "title": "FAIZ KHATRI",
-    "status": "INICIALIZANDO MOTORES DEL SISTEMA...",
-    "ready": "SISTEMA ONLINE"
+    "status": "INGENIERÍA DE SOFTWARE E IA",
+    "ready": "LISTO"
   },
   "hero": {
-    "eyebrow": "INGENIERO DE SOFTWARE // SISTEMAS DE IA // GUJARAT, INDIA",
+    "eyebrow": "INGENIERO DE SOFTWARE · INGENIERO DE IA · GUJARAT, INDIA",
     "role": "SOFTWARE ENGINEER | AI ENGINEER | FULL STACK DEVELOPER",
-    "tw_pre": "Sintetizando →",
+    "mobile_tagline": "Diseño sistemas de software <em>inteligentes</em>.",
+    "tw_pre": "Enfoque →",
     "typewriter": [
       "Flujos de IA Agéntica",
       "Arquitecturas Advanced RAG",
@@ -27,10 +28,10 @@ window.locale_es = {
       "Sistemas Full-Stack Escalables"
     ],
     "statement": "Arquitectando <strong>flujos de IA Agéntica</strong>, <strong>sistemas Advanced RAG</strong> y productos digitales de alto rendimiento con <strong>AWS Bedrock, Python y tecnologías web modernas</strong>. Con sede en Gujarat, India.",
-    "status_badge": "DISPONIBLE PARA IMPACTO GLOBAL",
+    "status_badge": "ABIERTO A ROLES DE SOFTWARE E IA",
     "btn_work": "Ver Proyectos ↓",
     "btn_resume": "Currículum ↗",
-    "btn_contact": "Iniciar Contacto →",
+    "btn_contact": "Contactar →",
     "scroll": "DESCUBRIR"
   },
   "about": {
@@ -134,7 +135,7 @@ window.locale_es = {
     "form_name": "Tu Nombre",
     "form_email": "Tu Correo Electrónico",
     "form_msg": "Detalles del Proyecto o Mensaje",
-    "btn_send": "Enviar Transmisión →",
+    "btn_send": "Enviar Mensaje →",
     "copied": "¡Copiado al portapapeles!"
   },
   "case_study": {
