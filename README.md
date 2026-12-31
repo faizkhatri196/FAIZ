@@ -58,6 +58,7 @@ I specialize in designing autonomous agentic workflows, production-ready Advance
 
 ## 🌟 Portfolio Experience Architecture
 
+- 🧪 **CareerLens AI Engineering Case Study**: Deep-dive architectural showcase featuring an interactive 10-stage ML/NLP pipeline inspector, verified metrics (`82%` reported accuracy, `10,000+` samples, `20+` features), technical deep dive, illustrative skills-gap walkthrough, and engineering decisions.
 - 🌐 **Full Multi-Language (i18n)**: Instant live translation across **English (EN)**, **Hindi (HI)**, **Japanese (JA)**, and **Spanish (ES)** with persistent selection.
 - 🧊 **Interactive 3D WebGL Scene**: Three.js neural lattice and quantum geometric core with cursor-reactive spring physics, throttled for mobile and battery optimization.
 - ⚡ **Cinematic Preloader & Motion**: Awwwards-grade initial loading sequence with animated numerical counter and seamless curtain reveal.
