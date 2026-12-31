@@ -225,20 +225,6 @@ async function runVisualQA() {
         const enNav = await page.locator('#dockLinks a').first().innerText();
         console.log(`  ✓ PASS: Switch back to English verified (first dock link: "${enNav}")`);
 
-        // Test CareerLens AI Pipeline Stage Inspector & capture case study screenshot
-        const caseStudyEl = page.locator('#careerlens-case-study');
-        await caseStudyEl.scrollIntoViewIfNeeded();
-        await page.waitForTimeout(350);
-        await page.click('.cs-pipeline-node[data-stage="features"]', { force: true });
-        await page.waitForTimeout(250);
-        const stageModText = await page.locator('#csStageModule').innerText();
-        if (!stageModText.toLowerCase().includes('feature_engineering.py')) {
-          errors.push(`CareerLens stage inspector did not update module text: "${stageModText}"`);
-        } else {
-          console.log(`  ✓ PASS: CareerLens pipeline stage inspector verified ("${stageModText}")`);
-        }
-        await page.screenshot({ path: path.join(SCREENSHOT_DIR, 'case-study-1280px.png'), fullPage: false });
-
         // Test Theme Toggle (Paper -> Dark -> Paper)
         await page.click('#themeToggleBtn', { force: true });
         await page.waitForTimeout(200);
